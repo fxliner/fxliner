@@ -1,10 +1,10 @@
 # FOREXREVIEW.TOP | FXLINER
 
-**Free MetaTrader 4/5 indicators · Currency analytics · Trading cost and risk tools · Independent forex education**
+**MetaTrader 4/5 indicators · MT5 Expert Advisors · Currency analytics · Trading cost and risk tools · Independent forex education**
 
 **[Explore FOREXREVIEW.TOP — guides, calculators and broker comparisons](https://forexreview.top/)**
 
-We publish practical tools for studying relative market momentum, price-action patterns and hypothetical trade costs before making independent trading decisions. The indicators below do not place orders.
+We publish practical tools for studying relative market momentum, price-action patterns and hypothetical trade costs before making independent trading decisions, alongside documented MT5 Expert Advisors. The indicators below do not place orders.
 
 ## Free, source-available MT4 / MT5 indicators
 
@@ -26,15 +26,25 @@ The free indicators have source distributions under their stated licenses. The T
 
 The Pro editions are proprietary commercial indicators. This repository provides product documentation and links only, not their source or paid executables.
 
+## MetaTrader 5 Expert Advisors
+
+| EA | What is available here | Official distribution |
+| --- | --- | --- |
+| [GSLP Active Research EA v2.31](https://github.com/fxliner/gslp-active-research-ea-mt5) | Free public research source, 17-input reference, example presets and documented historical results. Three selectable entry models; published experiments lost after modeled costs. | [Source and installation](https://github.com/fxliner/gslp-active-research-ea-mt5) · [MQL5 CodeBase](https://www.mql5.com/en/code/80121) |
+| [C2 Momentum Portfolio MT5](https://github.com/fxliner/c2-momentum-portfolio-mt5) | Public documentation and official images for the commercial C2 forex/gold and NB30 US100 portfolio EA. | [Configuration guide](https://github.com/fxliner/c2-momentum-portfolio-mt5/blob/main/docs/installation.md) · [MQL5 Market](https://www.mql5.com/en/market/product/211866) |
+
+Expert Advisors can execute trades when enabled. GSLP is a research release, with real-account trading disabled by default; its historical results do not establish a profitable edge. C2's executable is obtained through the official MQL5 Market; its proprietary source is not included in the documentation repository.
+
 ## Developer websites and resources
 
 - [ForexReview.top](https://forexreview.top/) — English-language forex research, guides, broker comparisons and trading calculators.
 - [ForexSignal24.com](https://forexsignal24.com/) — indicator resources, trading tools and technical tutorials.
 - [DasarForex.top](https://dasarforex.top/) — Indonesian forex education and broker research.
-- [MQL5 developer profile: fxliner](https://www.mql5.com/en/users/fxliner) — official indicator listings and community discussion.
+- [MQL5 developer profile: fxliner](https://www.mql5.com/en/users/fxliner) — official indicator and EA listings and community discussion.
 
 ## Development principles
 
 We aim for reproducible rules, transparent cost assumptions, readable documentation and clear limitations. Liquidity sweeps are OHLC patterns, not real order-book data. Currency strength scores are relative model readings, not probabilities of winning. Cost estimates are not guarantees of actual execution or profitability.
 
 **FXLINER / FOREXREVIEW.TOP** · [Website](https://forexreview.top/) · [Repositories](https://github.com/fxliner?tab=repositories) · [MQL5](https://www.mql5.com/en/users/fxliner)
+
