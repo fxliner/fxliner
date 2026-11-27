@@ -1,29 +1,40 @@
-# FOREXREVIEW.TOP
+# FOREXREVIEW.TOP | FXLINER
 
-**Free MetaTrader 4/5 indicators · Trading cost and risk tools · Independent forex education**
+**Free MetaTrader 4/5 indicators · Currency analytics · Trading cost and risk tools · Independent forex education**
 
 **[Explore FOREXREVIEW.TOP — guides, calculators and broker comparisons](https://forexreview.top/)**
 
-We publish practical tools and explanations for traders who want to examine trade costs, position sizing and price-action signals before making decisions. Our software is educational and does not place orders automatically.
+We publish practical tools for studying relative market momentum, price-action patterns and hypothetical trade costs before making independent trading decisions. The indicators below do not place orders.
 
-## Featured open-source MT4 / MT5 releases
+## Free, source-available MT4 / MT5 indicators
 
-| Free indicator | What it helps you study | Download / documentation |
+| Indicator | What it helps you study | Download / documentation |
 | --- | --- | --- |
-| **[True Trading Cost Planner](https://github.com/fxliner/true-trading-cost-planner-mt4-mt5)** | Model commission, slippage, possible swap, stop risk, position size, break-even and **net** risk-to-reward. | [MT4+MT5 release](https://github.com/fxliner/true-trading-cost-planner-mt4-mt5/releases/latest) · [Full FOREXREVIEW.TOP guide](https://forexreview.top/2026/11/15/true-trading-cost-net-risk-reward-mt4-mt5/) |
-| **[Smart Liquidity Hunter](https://github.com/fxliner/smart-liquidity-hunter-mt4-mt5)** | Examine previously confirmed swing-high/low candle sweeps, rejection filters and optional alerts. | [MT4+MT5 release](https://github.com/fxliner/smart-liquidity-hunter-mt4-mt5/releases/latest) · [Technical guide](https://forexsignal24.com/smart-liquidity-hunter/) |
+| [True Trading Cost Planner](https://github.com/fxliner/true-trading-cost-planner-mt4-mt5) | Position sizing, commission, slippage, break-even and estimated net reward-to-risk. | [MT4 + MT5 release](https://github.com/fxliner/true-trading-cost-planner-mt4-mt5/releases/latest) · [English guide](https://forexreview.top/2026/11/15/true-trading-cost-net-risk-reward-mt4-mt5/) |
+| [Smart Liquidity Hunter](https://github.com/fxliner/smart-liquidity-hunter-mt4-mt5) | Closed-bar sweeps of confirmed swing levels, rejection filters and optional alerts. | [MT4 + MT5 release](https://github.com/fxliner/smart-liquidity-hunter-mt4-mt5/releases/latest) · [Technical guide](https://forexsignal24.com/smart-liquidity-hunter/) |
+| [Gold Session Liquidity Free](https://github.com/fxliner/gold-session-liquidity-free-mt4-mt5) | XAUUSD session context, Asian range, price-action sweeps and manual risk planning. | [MT4 + MT5 source](https://github.com/fxliner/gold-session-liquidity-free-mt4-mt5) · [English guide](https://forexreview.top/2026/11/19/gold-session-liquidity-free-mt4-mt5-guide/) · [Panduan Indonesia](https://dasarforex.top/gold-session-liquidity-free-indikator-gold-mt4-mt5-gratis/) |
+| [Currency Strength Free](https://github.com/fxliner/fxliner/tree/main/indicators/currency-strength-free) | Relative strength of eight major currencies and rankings across up to 28 FX pairs. | [MT4 source](https://github.com/fxliner/fxliner/blob/main/indicators/currency-strength-free/MT4/Currency_Strength_Free_MT4.mq4) · [MT5 source](https://github.com/fxliner/fxliner/blob/main/indicators/currency-strength-free/MT5/Currency_Strength_Free.mq5) · [Setup and methodology](https://github.com/fxliner/fxliner/tree/main/indicators/currency-strength-free) |
 
-Both repositories provide **MQ4/MQ5 source, compiled EX4/EX5 files, installation instructions and MIT licenses**. Release-integrity checks and support instructions are included.
+The free indicators have source distributions under their stated licenses. The True Trading Cost Planner and Smart Liquidity Hunter repositories also provide compiled releases. Currency Strength Free is provided here as source code; compile it in the matching MetaEditor.
 
-## Learn more before trading
+## Professional indicators — official MQL5 Market editions
 
-- **[FOREXREVIEW.TOP](https://forexreview.top/)** — education, broker comparisons, and trading tools.
-- **[True Trading Cost: Net Risk/Reward Guide](https://forexreview.top/2026/11/15/true-trading-cost-net-risk-reward-mt4-mt5/)** — MT4/MT5 walkthrough, planning examples and trading cost assumptions.
-- **[Smart Liquidity Hunter: documentation](https://forexsignal24.com/smart-liquidity-hunter/)** — confirmed pivots, OHLC sweeps, filter parameters and limitations.
-- **[MQL5 developer profile: fxliner](https://www.mql5.com/en/users/fxliner)** — official indicator listings and community discussion.
+| Product | Research and planning features | Official listing |
+| --- | --- | --- |
+| [Gold Session Liquidity Pro MT5](https://github.com/fxliner/fxliner/tree/main/products/gold-session-liquidity-pro) | Gold session context and interactive position, risk, cost and target planning. | [MQL5 Market](https://www.mql5.com/en/market/product/210931) · [Panduan Indonesia](https://dasarforex.top/gold-session-liquidity-pro-panduan-mt5/) |
+| [Currency Matrix Pro MT4 & MT5](https://github.com/fxliner/fxliner/tree/main/products/currency-matrix-pro) | Multi-currency strength, timeframe alignment, correlations, estimated costs and exposure. | [MT4](https://www.mql5.com/en/market/product/211667) · [MT5](https://www.mql5.com/en/market/product/211542) · [English MT5 guide](https://forexreview.top/2026/11/25/currency-matrix-pro-mt5-user-guide-strength-correlation-costs-exposure/) |
+
+The Pro editions are proprietary commercial indicators. This repository provides product documentation and links only, not their source or paid executables.
+
+## Developer websites and resources
+
+- [ForexReview.top](https://forexreview.top/) — English-language forex research, guides, broker comparisons and trading calculators.
+- [ForexSignal24.com](https://forexsignal24.com/) — indicator resources, trading tools and technical tutorials.
+- [DasarForex.top](https://dasarforex.top/) — Indonesian forex education and broker research.
+- [MQL5 developer profile: fxliner](https://www.mql5.com/en/users/fxliner) — official indicator listings and community discussion.
 
 ## Development principles
 
-We aim for reproducible rules, transparent cost assumptions, readable documentation and clear limitations. **Liquidity sweeps are OHLC patterns, not real order-book data.** Cost estimates are not guarantees of actual execution or profitability.
+We aim for reproducible rules, transparent cost assumptions, readable documentation and clear limitations. Liquidity sweeps are OHLC patterns, not real order-book data. Currency strength scores are relative model readings, not probabilities of winning. Cost estimates are not guarantees of actual execution or profitability.
 
-**FOREXREVIEW.TOP** · [Website](https://forexreview.top/) · [GitHub releases](https://github.com/fxliner?tab=repositories) · [MQL5](https://www.mql5.com/en/users/fxliner)
+**FXLINER / FOREXREVIEW.TOP** · [Website](https://forexreview.top/) · [Repositories](https://github.com/fxliner?tab=repositories) · [MQL5](https://www.mql5.com/en/users/fxliner)
